@@ -16,3 +16,4 @@
 local.properties
 .env
 debug.keystore
+firebase_hosting/firebase-service-account.json
